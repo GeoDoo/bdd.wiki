@@ -1,1 +1,1 @@
-Famous terms and definitions
+Terms and definitions
