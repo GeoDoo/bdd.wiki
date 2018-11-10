@@ -1,1 +1,1 @@
-Welcome to the bdd wiki!
+Welcome to the BDD wiki!
